@@ -44,7 +44,7 @@ Build a cross-platform CLI tool that manages MCP servers behind a single gateway
 ### Step 2.3: Parse YAML in Go
 
 - [ ] Create `internal/config/loader.go` - loads `mcpctl.yaml`
-- [ ] Add `gopkg.in/yaml.v3` dependency
+- [x] Add `gopkg.in/yaml.v3` dependency
 - [ ] Learn `go get` and `go mod tidy`
 - [ ] Handle file reading and errors
 
