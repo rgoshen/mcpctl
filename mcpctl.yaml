@@ -1,0 +1,13 @@
+gateway:
+  port: 7000
+
+servers:
+  - name: github
+    service: mcp_github
+    route: /github
+    description: GitHub MCP server for repository management
+
+  - name: filesystem
+    service: mcp_filesystem
+    route: /filesystem
+    description: Local filesystem access MCP server
